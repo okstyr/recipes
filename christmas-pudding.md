@@ -1,5 +1,5 @@
 # gadrian's christmas pudding
-This a close approximation of versions 3 & 4 of the pudding
+This a close approximation of versions 3 & 4 of the pudding.
 
 ## equipment
 - pudding steamer (2 litre capacity) or 90cm<sup>2</sup> pudding cloth
@@ -13,7 +13,7 @@ This a close approximation of versions 3 & 4 of the pudding
 - if using a cloth, somewhere to hang the pudding
 
 ## ingredients
-### fruit and nuts
+### fruit and nuts - day 1
 As a cross-check, this adds up to 1800g
 
 - almonds whole 70g
@@ -25,23 +25,45 @@ As a cross-check, this adds up to 1800g
 - prunes 350g
 - raisins 250g
 - sultanas 350g
-### spices
+
+### spices - day 1
 - cinnamon 2.5 rounded teaspoons TODO: proper measure
 - cloves 3
 - nutmeg 0.25 nut (guess) TODO: proper measure
 - star anise 2 carpels (one of the 6 or 8 radiating parts of the whole pod)
-### other
-- bicarb 2 teaspoons
+
+### other - day 1
+- a bowl of water for soaking ginger
+- water 250g
+- rapadura/panella sugar 250g (maybe less). sure you can use brown or (shudder!) white sugar, but these add a better flavor
 - butter 250g
+- bicarb 2 teaspoons
+
+### other - day 2
 - eggs 3
 - plain flour 500g
 - some reserve flour if you are using a cloth
-- rapadura sugar 250g (maybe less)
 - rum 80g
-- water 250g
-- a bowl of water for soaking ginger
 
-## procedure
+## procedure - day 1 - fruit and nut mix
+You can do the whole thing on one day, but there is a fair bit of cooking and a bunch of cleanup in the middle. I usually try to do it over two days.
+
+- halve (or more) large pieces of ginger aiming for < 1cm<sup>3</sup>
+- soak ginger in a bowl of water (>20 mins)
+- halve prunes
+- weigh out rest of fruit and nuts
+- heat water, sugar, butter in a saucepan
+- drain ginger
+- add all fruit and nuts to saucepan
+- bring to boil, stirring frequently
+- simmer for a little while (< 8mins - full 8 mins if hanging)
+  - whole almonds should be just a little tender
+  - doesnt that smell nice?
+- when taking off heat, add bicarb and stir in (doesnt smell so nice now does it?)
+- if doing this on the day of cooking, stand to cool for 5 mins, then place saucepan in sink of icewater to cool
+- fruit and nut mix is ready to use when < 30&deg;C
+
+## proceedure - day 2 - the pudding
 
 ### get a big pot of water going on the stove
 This is just so the water wont take to long to bring to the boil
@@ -60,24 +82,6 @@ when you finally need it
   - just add many litres of water, you want it very deep
   - once its boiling you can turn it off
 
-### fruit and nuts
-this could be done the night before
-do these steps in order
-- halve (or more) large pieces of ginger aiming for < 1cm<sup>3</sup>
-- soak ginger in a bowl of water (>20 mins)
-- halve prunes
-- weigh out rest of fruit and nuts
-- heat water, sugar, butter in a saucepan
-- drain ginger
-- add all fruit and nuts to saucepan
-- bring to boil, stirring frequently
-- simmer for a little while (< 8mins - full 8 mins if hanging)
-  - whole almonds should be just a little tender
-  - doesnt that smell nice?
-- when taking off heat, add bicarb and stir in (doesnt smell so nice now does it?)
-- if doing this on the day of cooking, stand to cool for 5 mins, then place saucepan in sink of icewater to cool
-- fruit and nut mix is ready to use when < 30&deg;C
-
 ### flour mix
 - prepare spice mix
 - sift flour
@@ -93,6 +97,8 @@ do these steps in order
 - stir until well mixed or until your arm is numb
 
 ### pudding steamer
+Easiest method. recommended for noobs. does not develop a nice 'rind' on the pudding though.
+
 - make sure big pot is boiling
 - also have a kettle full of boiling water ready in case you need a top up
 - pour, scrape etc the mix into the pudding steamer
@@ -102,7 +108,18 @@ do these steps in order
 - top up with boiling water every 20 minutes or so
 - boil/simmer for 6 hours
 
+#### removing the pudding
+- take the pudding steamer out of the pot
+- set it aside to let it cool a little (or a lot if you are going to refrigerate it)
+- with a cake lifter or spatula, gently scrape around the side of the pudding steamer
+- invert steamer onto a plate
+- its ready to serve now, or it can be wrapped in some cling wrap and put in the fridge
+
 ### pudding cloth
+More difficult, but more traditional.  Would recommend doing this in the middle of winter and hang it in an un-heated part of the house.
+
+Note, my Grandma (in the southern hemisphere) used to make the pudding in september or so, and hang it up in the laundry.  still, most years there would be mould which she would cut off, douse with more brandy, re-flour and tie up again.  she did this a number of times until the pudding dried out enough to form a skin. A steamer is so much easier
+
 - make sure big pot is boiling vigourously
 - also have a kettle full of boiling water ready in case you need a top up
 - coat centre of cloth in a couple handfulls of flour, say about 30cm radius
@@ -115,15 +132,7 @@ do these steps in order
 - top up with boiling water every 20 minutes
 - boil for 6 hours
 
-## removing the pudding
-### pudding steamer
-- take the pudding steamer out of the pot
-- set it aside to let it cool a little (or a lot if you are going to refrigerate it)
-- with a cake lifter or spatula, gently scrape around the side of the pudding steamer
-- invert steamer onto a plate
-- its ready to serve now, or it can be wrapped in some cling wrap and put in the fridge
-
-### pudding cloth
+#### removing the pudding
 - lift the pudding out of the water immediately
 - hang it up somewhere breezy
 - after a day or so take the pudding down place on a cooling rack, and unwrap it (but leave it sitting on the cloth)

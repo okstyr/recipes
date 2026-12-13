@@ -2,10 +2,10 @@
 This a close approximation of versions 3 & 4 of the pudding.
 
 ## equipment
-- pudding steamer (2 litre capacity) or 90cm<sup>2</sup> pudding cloth
+- pudding steamer (bowl with lid - 2 litre capacity) or 90cm<sup>2</sup> pudding cloth
 - giant pot big enough to hold pudding bowl
 - one of those fold out steamer trays to put the pudding bowl on, or maybe a metal trivet with holes in it
-- saucepan large enough to hold all the fruit and nuts
+- saucepan or pot large enough to hold all the fruit and nuts
 - large mixing bowl (>3 litre capacity)
 - rope/string
   - some rope to make a handle for the pudding steamer
@@ -26,18 +26,18 @@ As a cross-check, this adds up to 1800g
 - raisins 250g
 - sultanas 350g
 
-### spices - day 1
+### other - day 1
+- a bowl of water for soaking ginger
+- water 250g
+- sugar 250g (maybe less) - in order of decreasing priority you should use: rapadura/panella sugar, demerara sugar, raw sugar, white (shudder!) sugar. As you move down that list, you may want to use a little less. white sugar or even raw sugar are quite a bit sweeter than rapdura or panella sugar, as they are much more refined. On the other hand rapdura or panella contribute a much richer flavor to the final product.
+- butter 250g
+- bicarb 2 teaspoons
+
+### spices - day 2
 - cinnamon 2.5 rounded teaspoons TODO: proper measure
 - cloves 3
 - nutmeg 0.25 nut (guess) TODO: proper measure
 - star anise 2 carpels (one of the 6 or 8 radiating parts of the whole pod)
-
-### other - day 1
-- a bowl of water for soaking ginger
-- water 250g
-- rapadura/panella sugar 250g (maybe less). sure you can use brown or (shudder!) white sugar, but these add a better flavor
-- butter 250g
-- bicarb 2 teaspoons
 
 ### other - day 2
 - eggs 3
@@ -56,7 +56,7 @@ You can do the whole thing on one day, but there is a fair bit of cooking and a 
 - drain ginger
 - add all fruit and nuts to saucepan
 - bring to boil, stirring frequently
-- simmer for a little while (< 8mins - full 8 mins if hanging)
+- simmer for 8mins
   - whole almonds should be just a little tender
   - doesnt that smell nice?
 - when taking off heat, add bicarb and stir in (doesnt smell so nice now does it?)
@@ -70,11 +70,11 @@ This is just so the water wont take to long to bring to the boil
 when you finally need it
 
 - pudding bowl:
-  - put steamer in big pot
+  - put steamer/trivet in big pot
   - cover steamer in water
   - add 2 litres of water
-  - place pudding bowl on steamer
-  - add water til it is about 2cm away from the top of the pudding bowl
+  - place pudding bowl on steamer - keep it pushed down as you add water in the next step
+  - add water til it is about 2cm away from the lid of the pudding bowl
   - take out pudding bowl
   - light the stove, let the water come to boiling while you are doing the rest
   - you can turn off the heat once its boiling if you arent ready yet

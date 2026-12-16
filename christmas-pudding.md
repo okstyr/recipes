@@ -16,11 +16,11 @@ This a close approximation of versions 3 & 4 of the pudding.
 ### fruit and nuts - day 1
 As a cross-check, this adds up to 1800g
 
-- almonds whole 70g
 - almonds slivered 30g
+- almonds whole 70g
 - currants 250g
 - ginger 150g (buderim naked or sub with crystalised)
-- glace cherries 150g
+- drained, bottled, sour cherries 150g
 - mixed peel 200g
 - prunes 350g
 - raisins 250g

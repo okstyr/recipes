@@ -1,5 +1,5 @@
 # gadrian's christmas pudding
-This a close approximation of versions 3 & 4 of the pudding.
+originally built by me and a friend over 4 puddings in a month or two. tweaked a little each year.
 
 ## equipment
 - pudding steamer (bowl with lid - 2 litre capacity) or 90cm<sup>2</sup> pudding cloth

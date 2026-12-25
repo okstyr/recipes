@@ -102,7 +102,7 @@ Easiest method. recommended for noobs. does not develop a nice 'rind' on the pud
 - make sure big pot is boiling
 - also have a kettle full of boiling water ready in case you need a top up
 - pour, scrape etc the mix into the pudding steamer
-- tie rope to pudding steamer handles to make a bigger handle
+- tie rope to pudding steamer handles to make a bigger handle so you can grab the bowl without getting your hands in the boiling water
 - lower pudding steamer gently in to the water
 - boil for 20 mins or so then reduce to simmer
 - top up with boiling water every 20 minutes or so
